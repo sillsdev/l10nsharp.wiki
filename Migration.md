@@ -6,6 +6,6 @@ Version 4.0 merges the two branches that use TMX or XLIFF files as translation m
 
 ```
 LocalizationManager.Create(TranslationMemory.XLiff, lang, "SampleApp", "SampleApp",
-    Application.ProductVersion, directoryOfInstalledXliffFiles, "MyCompany/L10NSharpSample",
-    icon, "sample@example.com", "SampleApp");
+    Application.ProductVersion, directoryOfInstalledXliffFiles,
+    "MyCompany/L10NSharpSample", icon, "sample@example.com", "SampleApp");
 ```
