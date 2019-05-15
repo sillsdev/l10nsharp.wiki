@@ -1,5 +1,3 @@
-# Migration
-
 This document describes necessary changes in client code when updating to a newer major version of l10nsharp.
 
 ## Migration to 4.0
