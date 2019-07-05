@@ -1,0 +1,1 @@
+See the documentation on the [libpalaso wiki](https://github.com/sillsdev/libpalaso/wiki/Release-Procedure).
